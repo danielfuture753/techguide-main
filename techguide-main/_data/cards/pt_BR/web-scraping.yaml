@@ -1,0 +1,35 @@
+name: Web Scraping
+logo: 
+short-description:
+key-objectives:
+  - Web scraping ou raspagem de dados na web é a extração de dados de websites.
+  - Usar o BeautifulSoup e Python para coletar dados
+  - Pesquisar e navegar no HTML
+  - Acessar o conteúdo e atributos das tags HTML
+  - Construir datasets com os resultados das raspagens
+aditional-objectives:
+contents:
+  - type: ARTICLE
+    title: "Tutorial para iniciantes: Web Scraping em Python"
+    link: https://medium.com/data-hackers/tutorial-para-iniciantes-web-scraping-em-python-bb71778ed40c
+  - type: ARTICLE
+    title: "Como fazer Web Scraping em Python"
+    link: https://medium.com/data-hackers/como-fazer-web-scraping-em-python-23c9d465a37f
+  - type: ARTICLE
+    title: "Scraping em Gráficos Interativos com Python"
+    link: https://medium.com/data-hackers/scraping-em-gr%C3%A1ficos-interativos-com-python-92e7a70d1e64
+  - type: ARTICLE
+    title: "Como capturar comentários do Youtube usando Python"
+    link: https://medium.com/data-hackers/como-capturar-coment%C3%A1rios-do-youtube-usando-python-64ea39a483e6
+  - type: YOUTUBE
+    title: "Simpledata: Aprenda Web Scraping de maneira fácil"
+    link: https://www.youtube.com/watch?v=OpX5Y7dzNjI
+  - type: YOUTUBE
+    title: "Web scraping interagindo em sites com formulários usando python e selenium"
+    link: https://www.youtube.com/watch?v=VKKJY0vH15A&list=PLFeyfVYazTkIYEFvAKB6SB-uJ-CWW4BrZ&ab_channel=Codifike
+
+alura-contents:
+  - type: ALURAPLUS
+    title: "Power BI: Web Scraping e tratamento de dados"
+    link: https://cursos.alura.com.br/extra/alura-mais/power-bi-web-scraping-e-tratamento-de-dados-c2026
+

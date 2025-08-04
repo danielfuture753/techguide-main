@@ -1,0 +1,42 @@
+name: Java - Manejo de Errores 
+logo: 
+short-description:
+key-objectives:
+  - El tratamiento de errores se refiere a los procedimientos de respuesta y recuperación de condiciones de error presentes en una aplicación de software. En otras palabras, es el proceso compuesto de anticipación, detección y resolución de errores de aplicación, de programación o de comunicación.
+  - Tratamiento de excepciones predefinidas
+  - Uso de 'Try' y 'catch'
+  - Crear excepciones específicas
+  - Hacer el proceso de depuración
+aditional-objectives:
+contents:
+  - type: SITE
+    title: "Breve introducción a las excepciones en Java"
+    link: https://www.it.uc3m.es/java/prog/resources/excepciones/index_es.html
+  - type: SITE
+    title: "Excepciones"
+    link: https://catedu.github.io/poo-java/excepciones.html
+  - type: SITE
+    title: "Excepción - Java Documentation (en inglés)"
+    link: https://docs.oracle.com/javase/7/docs/api/java/lang/Exception.html
+  - type: SITE
+    title: Excepciones - Oracle (en inglés) 
+    link: https://dev.java/learn/exceptions/
+  - type: SITE
+    title: "Excepciones Java - Documentación de IBM"
+    link: https://www.ibm.com/docs/es/i/7.1?topic=driver-java-exceptions
+  - type: ARTICLE
+    title: "Uso de excepciones en Java | IfgeekthenNTTdata"
+    link: https://ifgeekthen.nttdata.com/es/uso-de-excepciones-en-java
+  - type: ARTICLE
+    title: "Tipos de excepciones en Java"
+    link: https://www.linkedin.com/pulse/tipos-de-excepciones-en-java-oscar-eduardo-romero-mel%C3%A9ndez/?originalSubdomain=es
+  - type: YOUTUBE
+    title: "THROW 🤾‍♀️ en JAVA ☕ Lanzar EXCEPCIONES 💥 - YouTube"
+    link: https://www.youtube.com/watch?v=B6h6pIcj0WA
+  - type: YOUTUBE
+    title: "🚀 EXCEPCIONES en JAVA POO 🖥️ | TRY y CATCH | Explicación FÁCIL 💥#17"
+    link: https://www.youtube.com/watch?v=VHy6xFXJ1Rw&list=TLPQMDcwMzIwMjNzINQlG4Bhnw&index=4&ab_channel=TodoCode
+alura-contents:
+  - type: COURSE
+    title: "Java Excepciones: Aprenda a crear, lanzar y controlar excepciones"
+    link: https://app.aluracursos.com/course/java-excepciones

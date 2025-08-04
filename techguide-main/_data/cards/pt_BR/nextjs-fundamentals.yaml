@@ -1,0 +1,85 @@
+name: NextJS - Fundamentos
+logo: 
+short-description:
+key-objectives:
+  - Construir interfaces Web
+  - Diminuir o tempo de carregamento das páginas
+  - Renderizar páginas no lado do servidor
+  - Melhorar a performance em React
+  - Construir rotas de API com funções serveless
+  - CSS-in-JS
+aditional-objectives:
+contents:
+  - type: SITE
+    title: "Documentação: NextJS (inglês)"
+    link: https://nextjs.org/
+  - type: ARTICLE
+    title: "Introdução ao Next.js"
+    link: https://prensa.li/api-playbook/introducao-ao-nextjs/
+  - type: ARTICLE
+    title: "Next.js: O que é e porque utilizar este framework"
+    link: https://medium.com/codelblog/next-js-o-que-%C3%A9-e-porque-utilizar-este-framework-6180bad09133
+alura-contents:
+  - type: ARTICLE
+    title: "Next.JS: aplicações fullstack com super poderes"
+    link: https://www.alura.com.br/artigos/next-js
+  - type: ARTICLE
+    title: "NextJS: por que usar?"
+    link: https://www.alura.com.br/artigos/next-js-vantagens
+  - type: ARTICLE
+    title: "Navegação com Next.Js utilizando rotas dinâmicas"
+    link: https://www.alura.com.br/artigos/navegacao-next-js-utilizando-rotas-dinamicas
+  - type: ARTICLE
+    title: "Roteamento eficiente com Next.js: descobrindo o App Router"
+    link: https://www.alura.com.br/artigos/roteamento-eficiente-next-js-app-router
+  - type: ARTICLE
+    title: "Next: Server Actions aprendendo na prática"
+    link: https://www.alura.com.br/artigos/next-server-actions-aprendendo-pratica
+  - type: ARTICLE
+    title: "CSS com NextJS"
+    link: https://www.alura.com.br/artigos/css-com-next-js
+  - type: ARTICLE
+    title: "Como o Next.js ajuda no SEO das SPAs?"
+    link: https://www.alura.com.br/artigos/como-next-js-ajuda-no-seo-spas
+  - type: ARTICLE
+    title: "Next.js: criando aplicações fullstack"
+    link: https://www.alura.com.br/artigos/aplicacoes-fullstack
+  - type: ARTICLE
+    title: "Como proteger suas aplicações Next.js: práticas essenciais de segurança"
+    link: https://www.alura.com.br/artigos/nextjs-seguranca
+  - type: ARTICLE
+    title: "Autenticação moderna com OAuth 2.0 e OpenID Connect: dicas para desenvolvedores frontend"
+    link: https://www.alura.com.br/artigos/oauth-2-e-openid-connect
+  - type: ARTICLE
+    title: "Segurança do Next.js 14+ com Middlewares"
+    link: https://www.alura.com.br/artigos/next-js-middlewares
+  - type: podcast
+    title: "Hipsters.tech: Nextjs - Hipsters 220"
+    link: https://www.alura.com.br/podcast/nextjs-hipsters-ponto-tech-220-a652
+  - type: podcast
+    title: "Next.js: Visão Atual - Hipsters 399"
+    link: https://www.hipsters.tech/next-js-visao-atual-hipsters-ponto-tech-399/
+  - type: YOUTUBE
+    title: "Alura: Primeiros passos Next.js"
+    link: https://www.youtube.com/watch?v=slmtdlWNwcE
+  - type: YOUTUBE
+    title: "Alura: NextJs é o melhor framework (com Mario Souto)"
+    link: https://www.youtube.com/watch?v=7x4_HNC4Uu4
+  - type: YOUTUBE
+    title: "Conhecendo o Next.js - Hipsters.Talks 24"
+    link: https://www.youtube.com/watch?v=8uoRx4_6mOE
+  - type: COURSE
+    title: "Formação Next.JS"
+    link: https://www.alura.com.br/formacao-next-js
+  - type: COURSE
+    title: "Next.js: crie estratégias de componentes Server-Side"
+    link: https://cursos.alura.com.br/course/next-js-estrategias-componentes-server-side
+  - type: COURSE
+    title: "Next.js 14: desenvolvendo aplicações robustas com alta produtividade"
+    link: https://cursos.alura.com.br/formacao-next-js-14-aplicacoes-robustas-alta-produtividade
+  - type: COURSE
+    title: "Vercel IA SDK: construindo um Chatbot com Next.js"
+    link: https://cursos.alura.com.br/course/vercel-ia-sdk-construindo-chatbot-next-js
+  - type: COURSE
+    title: "Formação Next.js: autenticação e gestão de sessão"
+    link: https://www.alura.com.br/formacao-next-js-autenticacao-gestao-sessao

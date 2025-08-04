@@ -1,0 +1,33 @@
+name: Lottie
+logo: 
+short-description:
+key-objectives:
+  - Lottie es una biblioteca que analiza las animaciones de Adobe After Effects exportadas como json con Bodymovin y las renderiza de forma nativa en dispositivos móviles y en la web.
+aditional-objectives:
+contents:
+  - type: SITE
+    title: "Documentación: Lottie"
+    link: https://airbnb.io/lottie/#/README
+  - type: SITE
+    title: "Componentes Lottie"
+    link: https://lottiereact.com/components/Lottie
+  - type: SITE
+    title: "Cómo usar animaciones Lottie en una aplicación de React"
+    link: https://lottiefiles.com/es/blog/trabajando-con-lottie/como-usar-animaciones-lottie-en-una-aplicacion-de-react
+  - type: ARTICLE
+    title: "Lottie: qué es, para qué sirve y cómo utilizarlo en tu web"
+    link: https://refrescandonegocios.com/lottie/#:~:text=Lottie es una biblioteca creada,Aquí Airbnb lo explican debidamente.
+  - type: ARTICLE
+    title: "¿Cómo usar Lottie animations & React JS? 🖌️"
+    link: https://dev.to/franklin030601/como-usar-lottie-animations-react-js-4afj
+  - type: ARTICLE
+    title: "¿Cómo dar vida a tu web? ¡Aprende a hacer archivos Lottie en After Effects!"
+    link: https://trazos.net/como-dar-vida-a-tu-web-aprende-a-hacer-archivos-lottie-en-after-effects/#crear
+  - type: ARTICLE
+    title: "Cómo integrar Lottie View Animations en React Native"
+    link: https://rootstack.com/es/blog/como-integrar-lottie-view-animations-en-react-native
+  - type: YOUTUBE
+    title: "¿Qué es? ¿Cómo funciona? ¡De after effects a WEB"
+    link: https://www.youtube.com/watch?v=hLUBXENQSOc
+
+alura-contents:

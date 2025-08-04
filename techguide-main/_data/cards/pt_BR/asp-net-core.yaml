@@ -1,0 +1,42 @@
+name: ASP.NET Core
+logo: 
+short-description:
+key-objectives:
+  - ASP.NET Core é um framework de código aberto e multi-plataforma para a construção de aplicações baseadas na nuvem, tais como aplicações web, aplicações IoT e backends mobile.
+  - Criar aplicações e serviços Web
+  - Manter uma aplicações MVC	
+  - Desenvolver de interface do usuário da Web do lado do cliente
+  - Criar uma API Web
+aditional-objectives:
+contents:
+  - type: SITE
+    title: "Microsoft Docs: Visão geral do ASP.NET Core"
+    link: https://docs.microsoft.com/pt-br/aspnet/core/introduction-to-aspnet-core?view=aspnetcore-6.0
+  - type: ARTICLE
+    title: "ASP.NET Core: dicas úteis para o dia a dia de um Desenvolvedor - Parte 1"
+    link: https://renatogroffe.medium.com/asp-net-core-dicas-%C3%BAteis-para-o-dia-a-dia-de-um-desenvolvedor-parte-1-fd2e4b797472
+  - type: YOUTUBE
+    title: "Glaucia Lemos: Workshop - ASP.NET Core para Iniciantes"
+    link: https://www.youtube.com/watch?v=njlmcXxSHE4
+  - type: YOUTUBE
+    title: "Teacher Mauro Duarte: C# Introdução ao Asp.Net Core MVC"
+    link: https://www.youtube.com/watch?v=lwVvrRIS7aI
+alura-contents:
+  - type: PODCAST
+    title: "Hipsters.tech: ASP.NET Core – Hipsters 108"
+    link: https://www.hipsters.tech/asp-net-core-hipsters-108/
+  - type: PODCAST
+    title: "Hipsters.tech: .NET Core no Stack Overflow – Hipsters On The Road 20"
+    link: https://www.hipsters.tech/net-core-no-stack-overflow-hipsters-on-the-road-20/
+  - type: ARTICLE
+    title: "Como criar uma calculadora de IMC com ASP.NET Core Blazor"
+    link: https://www.alura.com.br/artigos/como-criar-calculadora-imc-com-asp-net-core-blazor
+  - type: YOUTUBE
+    title: "Alura: Criando sua primeira aplicação .NET Core no Linux"
+    link: https://www.youtube.com/watch?v=UZQqXPuKr1s
+  - type: COURSE
+    title: "Curso .NET 6: criando uma web API"
+    link: https://cursos.alura.com.br/course/dotnet-criando-web-api
+  - type: COURSE
+    title: "Formação ASP.Net Core: crie aplicações com C#, .NET, Entity Framework e LINQ"
+    link: https://cursos.alura.com.br/formacao-dotnet

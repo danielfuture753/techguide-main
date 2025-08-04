@@ -1,0 +1,57 @@
+name: SQL - Fundamentos
+logo: 
+short-description:
+key-objectives:
+  - SQL (Structured Query Language, traduzindo, Linguagem de Consulta Estruturada) é uma linguagem de programação padronizada que é usada para gerenciar bancos de dados relacionais e realizar várias operações sobre os dados neles contidos.
+  - Conhecer os comandos mais comuns do SQL
+  - Usar SELECT para consultar uma tabela
+  - Usar INSERT para inserir dados em uma tabela
+  - Usar UPDATE para atualizar uma tabela
+  - Usar DELETE para remover dados de uma tabela
+  - Usar JOIN para conectar os dados de múltiplas tabelas
+  - Conhecer as cláusulas (FROM, ORDER BY, etc)
+aditional-objectives:
+contents:
+  - type: ARTICLE
+    title: "SQL — O que é e como funciona na prática?"
+    link: https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a
+  - type: ARTICLE
+    title: "SQL: comandos básicos"
+    link: https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909
+  - type: YOUTUBE
+    title: "CreateSe: Comandos básicos do SQL"
+    link: https://www.youtube.com/watch?v=_rZxrqn0X-4  
+alura-contents:
+  - type: ARTICLE
+    title: "O que é SQL?"
+    link: https://www.alura.com.br/artigos/o-que-e-sql
+  - type: ARTICLE
+    title: "SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS"
+    link: https://www.alura.com.br/artigos/join-em-sql
+  - type: YOUTUBE
+    title: "Alura: O que é SQL e NoSQL?"
+    link: https://www.youtube.com/watch?v=aure5d3B88g
+  - type: COURSE
+    title: "Formação Conhecendo SQL"
+    link: https://www.alura.com.br/formacao-conhecendo-sql
+  - type: COURSE
+    title: "Curso SQL com MySQL: manipule e consulte dados"
+    link: https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql
+  - type: COURSE
+    title: "Formação SQL com MySQL Server da Oracle"
+    link: https://cursos.alura.com.br/formacao-oracle-mysql
+  - type: ARTICLE
+    title: "SQL e NoSQL: trabalhando com bancos relacionais e não relacionais"
+    link: https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais  
+  - type: COURSE
+    title: "Microsoft SQL Server 2022: conhecendo SQL"
+    link: https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql 
+  - type: COURSE
+    title: "Curso de PostgreSQL"
+    link: https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos 
+  - type: COURSE
+    title: "SQL com Oracle Database: manipule e consulte dados"
+    link: https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados 
+  - type: PODCAST
+    title: "SQL e MySQL"
+    link: https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270

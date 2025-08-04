@@ -1,0 +1,45 @@
+name: Gestão de Negócios
+tags:
+  - management
+expertise:
+  - name: Business Management Jr
+    cards:
+      - introduction-to-business-management:
+        priority: 10
+      - organization-and-business-structure:
+        priority: 10
+      - planning-and-strategic-goals:
+        priority: 10
+  - name: Business Management Mid
+    cards:
+      - strategic-management-and-decision-making:
+        priority: 9
+      - project-management:
+        priority: 9
+      - strategic-marketing-and-market-analysis:
+        priority: 9
+  - name: Business Management in depth
+    cards:
+      - leadership-and-team-management:
+        priority: 8
+      - digital-transformation-and-business-innovation:
+        priority: 8
+      - corporate-governance-and-compliance:
+        priority: 8
+collaboration:
+  - name: Gestão de Produtos
+    cards:
+      - product-management-fundamentals:
+        priority: 9
+      - management-3-0:
+        priority: 9
+      - agile-culture:
+        priority: 9
+  - name: Liderança
+    cards:
+      - management-practices-and-improvements:
+        priority: 9
+      - techniques-and-skills-for-leadership:
+        priority: 9
+      - guiding-people-to-high-performance:
+        priority: 9

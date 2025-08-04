@@ -1,0 +1,85 @@
+name: Estructura de Datos
+logo: 
+short-description:
+key-objectives:
+- En el contexto de los ordenadores, una estructura de datos es una forma específica de almacenar y organizar los datos en la memoria del ordenador para que esos datos puedan ser fácilmente recuperados y utilizados de forma eficiente cuando sea necesario posteriormente.
+- Conocer las principales estructuras de datos
+- Implementar las principales estructuras de datos
+aditional-objectives:
+contents:
+  - type: ARTICLE
+    title: "¿Qué es una estructura de datos en programación y para qué se utiliza?"
+    link: https://blog.soyhenry.com/que-es-una-estructura-de-datos-en-programacion/
+  - type: SITE
+    title: "Estructuras de datos - Documentación Python"
+    link: https://docs.python.org/es/3/tutorial/datastructures.html
+  - type: ARTICLE
+    title: "Estructuras de Datos y Algoritmos en Java"
+    link: https://programacion.net/articulo/estructuras_de_datos_y_algoritmos_en_java_309/4
+  - type: ARTICLE
+    title: "Estructuras de datos con Java: un enfoque práctico"
+    link: http://hp.fciencias.unam.mx/~alg/estructurasDeDatos/
+  - type: ARTICLE
+    title: "Colecciones: ARRAY, SET y DICTIONARY en Swift"
+    link: https://www.swiftbeta.com/colecciones-array-set-y-dictionary-en-swift/
+  - type: ARTICLE
+    title: "Colecciones en Swift y su manejo de memoria"
+    link: https://medium.com/@grago/colecciones-en-swift-y-su-manejo-de-memoria-61a03e236dd
+  - type: ARTICLE
+    title: "Estructuras de datos en .NET con C#"
+    link: https://www.genesisrrios.com/es/blog/estructuras-de-datos-en-csharp/
+  - type: YOUTUBE
+    title: "Estructuras de Datos | Primeros Pasos"
+    link: https://youtu.be/Df-sgxGzyTg
+  - type: YOUTUBE
+    title: "Qué son las estructuras de datos"
+    link: https://youtu.be/oQ0WkIdr73E?list=PLTd5ehIj0goMTSK7RRAPBF4wP-Nj5DRvT
+  - type: YOUTUBE
+    title: "¿Qué son y cómo funcionan los árboles? | Ejemplo de implementación"
+    link: https://youtu.be/tBaOQeyXYqg
+  - type: YOUTUBE
+    title: "Aprende: Estructura de Datos con Java"
+    link: https://www.youtube.com/watch?v=_9ScDWpqhFE
+  - type: YOUTUBE
+    title: "Introducción - 1 - Estructuras de Datos en C#"
+    link: https://www.youtube.com/watch?v=rqaqJXbauyA&ab_channel=nicosiored
+  - type: YOUTUBE
+    title: "Estructuras de datos con Python en 8 minutos: Listas, Tuplas, Conjuntos y Diccionarios"
+    link: https://www.youtube.com/watch?v=v25-m1LOUiU
+  - type: YOUTUBE
+    title: "Programación en Python | Colecciones | Diccionarios"
+    link: https://www.youtube.com/watch?v=vAy4IM7NLIQ
+alura-contents:
+  - type: ARTICLE 
+    title: "Estructura de datos: introducción"
+    link: https://www.aluracursos.com/blog/estructura-de-datos-introduccion
+  - type: ARTICLE
+    title: "Conociendo tuplas en Python"
+    link: https://www.aluracursos.com/blog/conociendo-las-tuplas-en-python
+  - type: ARTICLE
+    title: "Listas en Python: operaciones básicas"
+    link: https://www.aluracursos.com/blog/listas-de-python-operaciones-basicas
+  - type: ARTICLE
+    title: "Estructura de datos: computación práctica con Java"
+    link: https://www.aluracursos.com/blog/estructura-de-datos-computacion-practica-con-java
+  - type: ARTICLE
+    title: "Python: trabajando con diccionarios"
+    link: https://www.aluracursos.com/blog/python-trabajando-con-diccionarios
+  - type: ARTICLE
+    title: "Iterando una lista en Java"
+    link: https://www.aluracursos.com/blog/iterando-una-lista-en-java
+  - type: COURSE
+    title: "Python: avanzando en el lenguaje"
+    link: https://app.aluracursos.com/course/python-avanzando-lenguaje
+  - type: COURSE
+    title: "C#: array y tipos genéricos"
+    link: https://app.aluracursos.com/course/csharp-array-tipos-genericos
+  - type: COURSE
+    title: "Python Collections: listas y tuplas"
+    link: https://app.aluracursos.com/course/python-collections-listas-tuplas?utm_source=gnarus&utm_medium=timeline
+  - type: COURSE
+    title: "Curso de Java: trabajar con listas y colecciones de datos"
+    link: https://www.aluracursos.com/curso-online-java-trabajar-listas-colecciones-datos
+  - type: COURSE
+    title: "Java y java.util: Colecciones, Wrappers y Lambda expressions"
+    link: https://www.aluracursos.com/curso-online-java-util-coleciones-wrappers-lambda-expressions

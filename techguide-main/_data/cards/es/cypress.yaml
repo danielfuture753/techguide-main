@@ -1,0 +1,32 @@
+name: Cypress
+logo: 
+short-description:
+key-objectives:
+  - Cypress es una herramienta de prueba Front-end que permite configurar, escribir, ejecutar y depurar pruebas.
+aditional-objectives:
+contents:
+  - type: SITE
+    title: "Cypress: Documentación"
+    link: https://docs.cypress.io/guides/overview/why-cypress
+  - type: SITE
+    title: "Runebook - Cypress: Documentación"
+    link: https://runebook.dev/es/docs/cypress/
+  - type: ARTICLE
+    title: "Cypress: ¿Qué es? ¿Por qué y cómo lo usamos en Get on Board?"
+    link: https://medium.com/get-on-board-dev/cypress-qué-es-por-qué-y-cómo-lo-usamos-en-get-on-board-17688b453fdc
+  - type: ARTICLE
+    title: "Una guía práctica para las pruebas de extremo a extremo con Cypress"
+    link: https://mx.devoteam.com/expert-view/una-guia-practica-para-las-pruebas-de-extremo-a-extremo-con-cypress/
+  - type: ARTICLE
+    title: "Explorando Cypress: La guía definitiva basada en su documentación oficial"
+    link: https://www.acontracorrientech.com/explorando-cypress-la-guia-definitiva-basada-en-la-documentacion-oficial/
+  - type: YOUTUBE
+    title: "Aprende Testing en Cypress como lo hace un Senior en la vida real 🧪 | FullStack Javascript Bootcamp"
+    link: https://www.youtube.com/watch?v=HDFNjDKKO6A
+  - type: YOUTUBE
+    title: "PRUEBAS de API con CYPRESS IO | Tutorial de CYPRESS | Curso de CYPRESS"
+    link: https://www.youtube.com/watch?v=IppTzTFY0l8
+  - type: YOUTUBE
+    title: "🤖🚀 Tutorial de Cypress | Primer Test en Cypress io | Cypress Español"
+    link: https://www.youtube.com/watch?v=puyyzaZuIKI
+alura-contents:

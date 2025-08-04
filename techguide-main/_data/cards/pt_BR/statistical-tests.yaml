@@ -1,0 +1,35 @@
+name: Testes Estatísticos
+logo: 
+short-description:
+key-objectives:
+  - Testes estatísticos são usados para examinar as relações entre as variáveis e as hipóteses de teste.
+  - Criar intervalos de confiança para amostras
+  - Comparar grupos de amostras
+  - Executar testes estatísticos
+  - Planejar experimentos para a coleta de dados
+  - Propor modelos matemáticos para entender um dado problema
+  - Construir mapas de cores para auxiliar a interpretação dos dados
+aditional-objectives:
+contents:
+  - type: SITE
+    title: "ICD-UFMG: Testes de Hipóteses - Entendendo valores-p"
+    link: https://icd-ufmg.github.io/11-hipoteses/
+  - type: SITE
+    title: "ICD-UFMG: Testes AB  - Como comparar dois grupos"
+    link: https://icd-ufmg.github.io/10-ab/
+  - type: ARTICLE
+    title: "Testes de normalidade"
+    link: https://medium.com/dados-e-saude/testes-de-normalidade-9dc9068bcf80
+  - type: ARTICLE
+    title: "A importância dos Testes Estatísticos na Tomada de Decisões: uma abordagem prática com Python e R"
+    link: https://franciscofoz.medium.com/a-importância-dos-testes-estatísticos-na-tomada-de-decisões-uma-abordagem-prática-com-python-e-r-6678696fb69d
+  - type: YOUTUBE
+    title: "Prof. Dr. Petronio Silva: Ciência de Dados - Métricas e Testes"
+    link: https://www.youtube.com/watch?v=gRfS2ns-r0Q
+alura-contents:
+  - type: COURSE
+    title: "Data Science: testando relações com Regressão Linear"
+    link: https://cursos.alura.com.br/course/data-science-testando-relacoes-regressao-linear
+  - type: COURSE
+    title: "Data Science: testando hipóteses"
+    link: https://cursos.alura.com.br/course/data-science-testando-hipoteses

@@ -1,0 +1,25 @@
+name: Power BI
+logo: 
+short-description:
+key-objectives:
+  - O Microsoft Power BI é um serviço de análise de negócios e analise de dados da Microsoft. O objetivo do Power BI é fornecer visualizações interativas e recursos de business intelligence (BI) em uma interface para que os usuários finais criem relatórios e dashboards personalizados.
+  - Os cursos abrangem desde uma introdução ao Power BI até tópicos avançados, como mergulho na linguagem M, modelagem de dados e aplicação de DAX ao negócio.
+  - Os artigos fornecem insights e exemplos práticos sobre o desenvolvimento de dimensão calendário com a linguagem M.
+  - Os podcasts abordam temas como inteligência aplicada no Power BI.
+  - Os recursos são adequados para iniciantes que desejam aprender sobre o Power BI e também para usuários avançados em busca de aprimoramento.
+  - O Guia oferece uma oportunidade de aprofundamento no mundo do Power BI, fornecendo conhecimentos abrangentes sobre visualização e análise de dados.
+aditional-objectives:
+contents:
+  - type: ARTICLE
+    title: "Especificação da linguagem do Power Query M - Microsoft"
+    link: https://learn.microsoft.com/pt-br/powerquery-m/power-query-m-language-specification
+  - type: COURSE
+    title: "Microsoft Learn Power BI"
+    link: "https://learn.microsoft.com/pt-br/training/browse/?products=power-bi"
+  - type: COURSE
+    title: "Introdução às expressões no Power Automate"
+    link: "https://learn.microsoft.com/pt-br/training/modules/introduction-expressions/"
+alura-contents:
+  - type: COURSE
+    title: "Formação Dominando o Power BI"
+    link: https://cursos.alura.com.br/formacao-dominando-power-bi

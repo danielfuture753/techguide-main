@@ -1,0 +1,44 @@
+name: Penetration Testing - Fundamentos
+logo: 
+short-description:
+key-objectives:
+  - Pentest (Penetration Testing) é a prática de testar um sistema de computador, rede ou aplicativo da Web para encontrar vulnerabilidades que um invasor possa explorar, simulando um ataque contra os ativos de TI de uma organização.
+contents:
+  - type: ARTICLE
+    title: "What is Penetration Testing?"
+    link: https://medium.com/edureka/what-is-penetration-testing-f91668e2291a
+  - type: ARTICLE
+    title: "From Zero to your first Penetration Test"
+    link: https://medium.com/hootsuite-engineering/penetration-testing-d887d081c5c5
+  - type: ARTICLE
+    title: "Quick Guide to Web Penetration Testing"
+    link: https://corneacristian.medium.com/quick-guide-to-web-penetration-testing-546c6196c909
+  - type: ARTICLE
+    title: "Pentesting Fundamentals"
+    link: https://infosecwriteups.com/pentesting-fundamentals-tryhackme-717f51d6126b
+  - type: YOUTUBE
+    title: "O que é um Pentest?"
+    link: https://www.youtube.com/watch?v=Gf_BYCCkPiM
+  - type: YOUTUBE
+    title: "Como fazer um Pentest Externo do zero"
+    link: https://www.youtube.com/watch?v=H1auWPjioeU
+  - type: YOUTUBE
+    title: "Qual a diferença entre Pentest e Bug Bounty?"
+    link: https://www.youtube.com/watch?v=ee4Yw8SNvis
+alura-contents:
+  - type: COURSE
+    title: "Curso Pentest: explorando vulnerabilidades em aplicações web"
+    link: https://cursos.alura.com.br/course/pentest-explorando-vulnerabilidades-aplicacoes-web
+  - type: COURSE
+    title: "Curso Pentest: investigando vulnerabilidades em um servidor de aplicações web"
+    link: https://cursos.alura.com.br/course/pentest-vulnerabilidades-servidor-aplicacoes-web
+  - type: COURSE
+    title: "Curso Pentest: combinando vulnerabilidades e acessando o Shell"
+    link: https://cursos.alura.com.br/course/pentest-combinando-vulnerabilidades-acessando-shell
+fiap-contents:
+  - type: COURSE
+    title: "[FIAP] Cyber Security Fundamentals & Skills"
+    link: https://www.fiap.com.br/shift/curso/tecnologia/cyber-security-fundamentals-e-skills-online/
+  - type: COURSE
+    title: "[FIAP] DPO - Data Protection Officer"
+    link: https://www.fiap.com.br/shift/curso/tecnologia/dpo-4-0/

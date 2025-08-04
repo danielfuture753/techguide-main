@@ -1,0 +1,58 @@
+name: TypeScript - Fundamentos
+logo:
+short-description:
+key-objectives:
+  - TypeScript é uma linguagem de programação fortemente tipada que se baseia em JavaScript.
+  - Entender a fundo o que são tipos e a importância da tipagem
+  - Aprender o que é o TypeScript, por que foi criado, como ele funciona e sua relação com o JavaScript
+  - Conhecer as ferramentas do TypeScript (integração com o editor de código, verificador estático e compilador)
+  - Escrever código em TypeScript com suas ferramentas (interfaces, enum, decorators, etc)
+  - Desenvolver aplicações em TypeScript
+aditional-objectives:
+contents:
+  - type: SITE
+    title: "Microsoft Docs: Compreendendo o TypeScript"
+    link: https://docs.microsoft.com/pt-br/archive/msdn-magazine/2015/january/typescript-understanding-typescript
+  - type: ARTICLE
+    title: "TypeScript: O guia definitivo"
+    link: https://oieduardorabelo.medium.com/typescript-o-guia-definitivo-1a63b04259cc
+  - type: YOUTUBE
+    title: "Mario Souto - Dev Soutinho: Linguagens Sem Tipos, dá pra ficar bom programando nelas? JavaScript vs TypeScript"
+    link: https://www.youtube.com/watch?v=t-9-pkh5FDQ
+  - type: SITE
+    title: "Documentação: TypeScript para o Novo Programador"
+    link: https://www.typescriptlang.org/pt/docs/handbook/typescript-from-scratch.html
+alura-contents:
+  - type: ARTICLE
+    title: "Javascript ou Typescript?"
+    link: https://www.alura.com.br/artigos/javascript-ou-typescript
+  - type: PODCAST
+    title: "Hipsters.tech: O Hype do TypeScript - Hipsters Ponto Tech #207"
+    link: https://www.alura.com.br/podcast/o-hype-do-typescript-hipsters-207-a344
+  - type: PODCAST
+    title: "Hipsters.tech: TechGuide: Typescript - Hipsters Ponto Tech #378"
+    link: https://www.alura.com.br/podcast/hipsterstech-techguide-typescript-hipsters-ponto-tech-378-a9120
+  - type: YOUTUBE
+    title: "Alura: Quais são as principais vantagens do Typescript?"
+    link: https://www.youtube.com/watch?v=snwevp02sIw
+  - type: YOUTUBE
+    title: "Alura: Imersão React Live 02 - TypeScript no nosso projeto React"
+    link: https://www.youtube.com/watch?v=SpWFDTvgS9k
+  - type: COURSE
+    title: "Formação TypeScript: desenvolva front-end com mais produtividade"
+    link: https://cursos.alura.com.br/formacao-typescript-desenvolva-front-end-produtividade
+  - type: COURSE
+    title: "Formação Typescript"
+    link: https://www.alura.com.br/formacao-typescript
+  - type: COURSE
+    title: "Formação React com Typescript"
+    link: https://www.alura.com.br/formacao-react-ts
+  - type: COURSE
+    title: "Curso Typescript: construção de uma API com tipagem segura"
+    link: https://cursos.alura.com.br/course/typescript-construcao-api-tipagem-segura
+  - type: COURSE
+    title: "Curso TypeScript: desenvolvendo validações e tratando erros"
+    link: https://cursos.alura.com.br/course/typescript-desenvolvendo-validacoes-tratando-erros
+  - type: COURSE
+    title: "Padrões de projeto com TypeScript: aprimorando uma API com arquitetura limpa"
+    link: https://www.alura.com.br/curso-online-padroes-projeto-typescript-api-arquitetura-limpa

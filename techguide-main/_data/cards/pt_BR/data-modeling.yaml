@@ -1,0 +1,28 @@
+name: Modelagem de dados
+logo:
+short-description:
+key-objectives:
+  - A Modelagem de Dados é uma área essencial para a compreensão e organização das informações em um sistema ou banco de dados. 
+  - Nesse conjunto de conteúdos, você aprenderá as técnicas e conceitos fundamentais para modelar dados de forma eficiente e estruturada, visando obter informações relevantes para a tomada de decisões.
+aditional-objectives:
+contents:
+  - type: ARTICLE
+    title: "O que é modelagem de dados?"
+    link: https://powerbi.microsoft.com/pt-br/what-is-data-modeling/
+  - type: COURSE
+    title: "Modelar dados no Power BI"
+    link: https://learn.microsoft.com/pt-br/training/paths/model-power-bi/?ns-enrollment-type=Collection&ns-enrollment-id=djwu3eywpk4nm
+  - type: YOUTUBE
+    title: "Curso de Modelagem de dados"
+    link: https://www.youtube.com/playlist?list=PLucm8g_ezqNoNHU8tjVeHmRGBFnjDIlxD 
+
+alura-contents:
+  - type: COURSE
+    title: "Formação Modelagem de dados"
+    link: https://www.alura.com.br/formacao-modelagem-dados 
+  - type: ARTICLE
+    title: "Relacionamento reflexivo na modelagem de banco de dados"
+    link: https://www.alura.com.br/artigos/relacionamento-reflexivo-modelagem-banco-de-dados 
+  - type: ARTICLE
+    title: "Normalização: o que é, para que serve e como usá-la"
+    link: https://www.alura.com.br/artigos/normalizacao

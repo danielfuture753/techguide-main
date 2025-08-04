@@ -1,0 +1,43 @@
+name: Modelagem 3D
+tags:
+  - modelagem
+expertise:
+  - name: Nível 1
+    cards:
+      - modelagem-1-fundamentos:
+        priority: 10
+      - modelagem-1-box-modeling:
+        priority: 9
+      - modelagem-1-composicao:
+        priority: 9
+  - name: Nível 2
+    cards:
+      - modelagem-2-poligonal:
+        priority: 10
+      - modelagem-2-texturizacao:
+        priority: 9
+      - modelagem-3-animacao:
+        priority: 9
+  - name: Nível 3
+    cards:
+      - modelagem-3-animacao:
+        priority: 10
+      - modelagem-3-poly-by-poly:
+        priority: 9
+collaboration:
+  - name: Desenho
+    cards:
+      - modelagem-desenho-estrutura:
+        priority: 10
+      - modelagem-desenho-anatomia:
+        priority: 10
+      - modelagem-desenho-acabamento:
+        priority: 9
+  - name: Design de Jogos
+    cards:
+      - modelagem-jogos-personagem:
+        priority: 10
+      - modelagem-jogos-cenarios:
+        priority: 9
+      - modelagem-jogos-animacao:
+        priority: 9

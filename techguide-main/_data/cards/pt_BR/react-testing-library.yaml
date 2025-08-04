@@ -1,0 +1,33 @@
+name: React Testing Library
+logo:
+short-description:
+key-objectives:
+  - A React Testing Library se baseia na DOM Testing Library adicionando APIs para trabalhar com componentes React. É um conjunto de auxiliares que permitem testar componentes React sem depender de seus detalhes de implementação.
+  - Testar componentes React
+aditional-objectives:
+contents:
+  - type: SITE
+    title: "React: Documentação - Visão Geral sobre Testes"
+    link: https://pt-br.reactjs.org/docs/testing.html#gatsby-focus-wrapper
+  - type: YOUTUBE
+    title: "Washington Developer: React: Teste seus componentes | Jest | Testing Library"
+    link: https://www.youtube.com/watch?v=pbwXsjVEMqg
+  - type: SITE
+    title: "React Testing Library: Documentação (inglês)"
+    link: https://testing-library.com/docs/react-testing-library/intro/
+  - type: SITE
+    title: "Desmistificando testes no Frontend"
+    link: https://marcosviniciosneves.medium.com/desmistificando-testes-no-frontend-52afaeb6b35a
+alura-contents:
+  - type: ARTICLE
+    title: "Testes automatizados: como melhorar qualidade e confiabilidade do seu software"
+    link: https://www.alura.com.br/artigos/testes-automatizados
+  - type: COURSE
+    title: "Curso React JS: crie testes com Jest e Testing Library e garanta o funcionamento do Front-end"
+    link: https://cursos.alura.com.br/course/react-js-testes-automatizados-front-end
+  - type: COURSE
+    title: "Formação Melhore sua aplicação React com testes automatizados"
+    link: https://cursos.alura.com.br/formacao-react-testes-automatizados
+  - type: COURSE
+    title: "Curso React: testando os seus componentes"
+    link: https://cursos.alura.com.br/course/react-testando-componentes

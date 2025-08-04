@@ -1,0 +1,30 @@
+name: JavaScript - Modularização
+logo: 
+short-description:
+key-objectives:
+  - Isolar partes do código em módulos
+  - Usar import e export
+aditional-objectives:
+contents:
+  - type: SITE
+    title: "MDN Web Docs: Módulos JavaScript"
+    link: https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Modules
+  - type: ARTICLE
+    title: "Utilizando Módulos Javascript De Forma Nativa"
+    link: https://blog.matheuscastiglioni.com.br/utilizando-modulos-javascript-de-forma-nativa/
+  - type: YOUTUBE
+    title: "Evandro Falleiros: Introdução à POO com JS - Modularização e importações"
+    link: https://www.youtube.com/watch?v=KL0qEMbTYFE
+  - type: YOUTUBE
+    title: "Professor Edson Maia: JS OO Modularizar o código import e export"
+    link: https://www.youtube.com/watch?v=RMK5WdPGWDU
+alura-contents:
+  - type: ARTICLE
+    title: "Um guia para importação e exportação de módulos com JavaScript"
+    link: https://www.alura.com.br/artigos/guia-importacao-exportacao-modulos-javascript
+  - type: SITE
+    title: "Primeiras aulas do curso JavaScript: de padrões a uma abordagem funcional"
+    link: https://www.alura.com.br/conteudo/javascript-padroes-abordagem-funcional
+  - type: COURSE
+    title: "Curso JavaScript: de padrões a uma abordagem funcional"
+    link: https://www.alura.com.br/curso-online-javascript-padroes-abordagem-funcional

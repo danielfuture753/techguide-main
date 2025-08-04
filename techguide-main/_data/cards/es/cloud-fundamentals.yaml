@@ -1,0 +1,89 @@
+name: Cloud - Fundamentos
+logo: 
+short-description:
+key-objectives:
+  - La computación en nube, o cloud computing, es la distribución de servicios informáticos a través de Internet mediante un modelo de tarificación de pago por uso. Una nube se compone de varios recursos informatizados, desde los propios ordenadores (o instancias, en terminología de nube) hasta las redes, el almacenamiento, las bases de datos y todo lo que les rodea. En otras palabras, todo lo que normalmente se necesita para montar el equivalente a una sala de servidores, o incluso un centro de datos completo, estará listo para usar, configurar y ejecutar.
+  - Conocer la diferencia entre IaaS, PaaS y SaaS
+  - Conocer los mayores proveedores de nube
+  - Especializarse en un proveedor específico de su preferencia
+aditional-objectives:
+contents:
+ - type: SITE
+   title: "¿Qué es la informática en la nube? | Microsoft Azure"
+   link: https://azure.microsoft.com/es-es/resources/cloud-computing-dictionary/what-is-cloud-computing/
+ - type: SITE
+   title: "Amazon AWS: ¿Qué es la computación en nube?"
+   link: https://aws.amazon.com/en/what-is-cloud-computing/
+ - type: SITE
+   title: "Tipos de computación en la nube"
+   link: https://aws.amazon.com/es/types-of-cloud-computing/
+ - type: SITE
+   title: "¿Cómo funciona Azure?"
+   link: https://learn.microsoft.com/es-es/azure/cloud-adoption-framework/get-started/what-is-azure
+ - type: SITE
+   title: "¿Qué es el almacenamiento en la nube?"
+   link: https://aws.amazon.com/es/what-is/cloud-storage/
+ - type: SITE
+   title: "¿Qué es la seguridad en la nube?"
+   link: https://cloud.google.com/learn/what-is-cloud-security?hl=es-419
+ - type: SITE
+   title: "Arquitectura sin servidor"
+   link: https://learn.microsoft.com/es-es/dotnet/architecture/serverless/serverless-architecture
+ - type: SITE
+   title: "¿Qué es Docker?"
+   link: https://aws.amazon.com/es/docker/
+ - type: ARTICLE
+   title: "Guía para principiantes sobre los fundamentos de la computación en nube"
+   link: https://scientya.com/a-beginners-guide-to-the-basics-of-what-cloud-computing-is-about-e8b3b7f25a30/
+ - type: ARTICLE
+   title: "Cloud Computing para principiantes"
+   link: https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/
+ - type: ARTICLE
+   title: "¿Qué es Google Cloud y para qué sirve?"
+   link: https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform
+ - type: YOUTUBE
+   title: "¿Qué es computación en la nube? | ¿Qué es cloud computing? | Explicado en 4 minutos"
+   link: https://youtu.be/MCKdahh2lSo
+ - type: YOUTUBE
+   title: "📌CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud"
+   link: https://youtu.be/VR8aXePkQ5M
+ - type: YOUTUBE
+   title: "¿Qué es AWS?"
+   link: https://www.youtube.com/watch?v=x2vrg7HuM6g
+ - type: YOUTUBE
+   title: "¿ Cómo empiezo con Google Cloud? (Hablemos en Cloud)"
+   link: https://www.youtube.com/watch?v=OiDWqu0oQfo
+ - type: YOUTUBE
+   title: "Introducción a la infraestructura de Google Cloud"
+   link: https://www.youtube.com/watch?v=209DGQCism4
+ - type: YOUTUBE
+   title: "¿Qué es la Computación en la Nube? | AWS desde cero - Parte 1: Introducción"
+   link: https://www.youtube.com/watch?v=IciVhWQ8npw    
+alura-contents:
+ - type: ARTICLE
+   title: "¿Qué es Cloud y sus principales servicios?"
+   link: https://www.aluracursos.com/blog/que-es-cloud-y-sus-principales-servicios
+ - type: ARTICLE
+   title: "Conociendo Terraform"
+   link: https://www.aluracursos.com/blog/conociendo-terraform
+ - type: ARTICLE
+   title: "Empezando con Docker"
+   link: https://www.aluracursos.com/blog/empezando-con-docker
+ - type: ARTICLE
+   title: "Heroku, Vercel y otras opciones de cloud como plataforma"
+   link: https://www.aluracursos.com/blog/heroku-vercel-y-otras-opciones-de-cloud-como-plataforma
+ - type: YOUTUBE
+   title: "Fundamentos del OCI | Contenidos ONE"
+   link: https://youtu.be/rEgSc0UqX-g
+ - type: COURSE
+   title: "Curso Oracle Cloud Infrastructure: implementación de una aplicación en la nube"
+   link: https://app.aluracursos.com/course/oracle-cloud-infrastructure-implementacion-aplicacion-nube
+ - type: COURSE
+   title: "Curso Oracle Cloud Infrastructure: base de datos e infraestructura como código"
+   link: https://app.aluracursos.com/course/oracle-cloud-infrastructure-base-datos-infraestructura-codigo
+ - type: COURSE
+   title: "Curso Deploy en Amazon EC2: Alta disponibilidad y escalabilidad de una aplicación"
+   link: https://app.aluracursos.com/course/deploy-amazon-ec2-alta-disponibilidad-escalabilidad
+ - type: COURSE
+   title: "Curso Amazon Lightsail: Simplificando la nube"
+   link: https://app.aluracursos.com/course/amazon-lightsail-simplificando-nube

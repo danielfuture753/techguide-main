@@ -1,0 +1,36 @@
+name: LINQ
+logo: 
+short-description:
+key-objectives:
+  - O LINQ (Language-Integrated Query) é o nome de um conjunto de tecnologias com base na integração de recursos de consulta diretamente na linguagem C#.
+  - Criar consultas
+  - Conhecer as cláusulas Select e Where
+  - Consultar coleções de objetos em memória
+  - Mapear o banco de dados com Linq to Sql
+aditional-objectives:
+contents:
+  - type: SITE
+    title: "Microsoft Docs: LINQ (Consulta Integrada à Linguagem) (C#)"
+    link: https://docs.microsoft.com/pt-br/dotnet/csharp/programming-guide/concepts/linq/
+  - type: SITE
+    title: "Microsoft Docs: Introdução a consultas LINQ (C#)"
+    link: https://docs.microsoft.com/pt-br/dotnet/csharp/programming-guide/concepts/linq/introduction-to-linq-queries
+  - type: ARTICLE
+    title: "LINQ: Menos esforço, mais dados"
+    link: https://lucas-eschechola.medium.com/linq-menos-esfor%C3%A7o-mais-dados-7354640afba1
+  - type: YOUTUBE
+    title: "Willian Menezes: C# - Introdução ao LINQ"
+    link: https://www.youtube.com/watch?v=ja1nORsswSU
+  - type: YOUTUBE
+    title: "Willian Menezes: C# - LINQ - Criando a primeira consulta"
+    link: https://www.youtube.com/watch?v=gC4A54H-EdQ
+  - type: YOUTUBE
+    title: "André Secco: Recursos do C# - LINQ"
+    link: https://www.youtube.com/watch?v=z7SsqZEDKts
+alura-contents:
+  - type: COURSE
+    title: "Curso C#: consumindo API, gravando arquivos e utilizando o LINQ"
+    link: https://cursos.alura.com.br/course/c-sharp-consumindo-api-gravando-arquivos-linq
+  - type: COURSE
+    title: "Curso C# LINQ: explorando ferramentas de consulta"
+    link: https://cursos.alura.com.br/course/chsharp-linq-explorando-ferramentas-consulta

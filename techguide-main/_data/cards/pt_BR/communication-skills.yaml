@@ -1,0 +1,20 @@
+name: Habilidades de comunicação
+logo: 
+short-description:
+key-objectives:
+  - Um bom nível de comunicação facilita o atingimento de objetivos, resolução de problemas, além de aumentar a produtividade, porque cada profissional saberá exatamente o que se espera dele e transmitir com clareza suas ideias.
+aditional-objectives:
+contents:
+  - type: YOUTUBE
+    title: "As 3 Principais Habilidades de Comunicação para se Destacar Em 2024 | Óh Quem Fala"
+    link: https://www.youtube.com/watch?v=0gtLy5Spq2s
+  - type: YOUTUBE
+    title: "Elementos da comunicação - Brasil Escola"
+    link: https://www.youtube.com/watch?v=i-3h6ptGEMs
+  - type: YOUTUBE
+    title: "Resumo fácil para entender os elementos da comunicação"
+    link: https://www.youtube.com/watch?v=fKFxDD2xjBU
+alura-contents:
+  - type: COURSE
+    title: "Formação Comunicação"
+    link: https://cursos.alura.com.br/formacao-comunicacao

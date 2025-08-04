@@ -1,0 +1,76 @@
+name: Git e GitHub - Fundamentos
+logo: 
+short-description:
+key-objectives:
+  - Git é um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes com velocidade e eficiência.
+  - GitHub é um serviço de hospedagem para desenvolvimento de software e controle de versão usando Git.
+  - Criar um repositório
+  - Clonar um repositório
+  - Fazer commit, push e pull de e para o repositório
+  - Reverter um commit
+  - Criar branches e pul requests
+  - Lidar com merge e conflitos
+aditional-objectives:
+  - Fazer deploy do seu código com o GitHub Pages
+contents:
+  - type: SITE
+    title: "GitHub Documentação"
+    link: https://docs.github.com/pt
+  - type: SITE
+    title: "GitHub Pages Documentação"
+    link: https://docs.github.com/pt/pages/getting-started-with-github-pages/about-github-pages
+  - type: SITE
+    title: "Git School - Visualizing Git"
+    link: https://git-school.github.io/visualizing-git/
+  - type: SITE
+    title: "Dangit, Git!?!"
+    link: https://dangitgit.com/
+  - type: YOUTUBE
+    title: "Rafaella Ballerini: O que é Git e GitHub? - definição e conceitos importantes 1/2"
+    link: https://www.youtube.com/watch?v=DqTITcMq68k
+  - type: YOUTUBE
+    title: "Rafaella Ballerini: Como usar Git e GitHub na prática! - desde o primeiro commit até o pull request! 2/2"
+    link: https://www.youtube.com/watch?v=UBAX-13g8OM
+  - type: YOUTUBE
+    title: "Mario Souto - Dev Soutinho: Git: Entendendo de vez como funciona do melhor e mais visual jeito possível"
+    link: https://www.youtube.com/watch?v=4-tfJ-ZyA0Q
+  - type: YOUTUBE
+    title: "Mario Souto - Dev Soutinho: Como colocar seu projeto no ar DE GRAÇA via GitHub! | Hospedagem com GitHub Pages"
+    link: https://www.youtube.com/watch?v=BU-w2_Aae54
+  - type: YOUTUBE
+    title: "CodandoTV(Rods) - 5 coisas que você precisa saber sobre Git"
+    link: https://youtu.be/MqoqPzjQyCY?si=VI_mT8EowuemptmU  
+  - type: YOUTUBE
+    title: "CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub"
+    link: https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A
+alura-contents:
+  - type: ARTICLE
+    title: "Git e Github: O que são, Como Configurar e Primeiros Passos"
+    link: https://www.alura.com.br/artigos/o-que-e-git-github
+  - type: ARTICLE
+    title: "Mais git com o hub: a linha de comando do Github"
+    link: https://www.alura.com.br/artigos/github-na-linha-de-comando
+  - type: PODCAST
+    title: "Hipsters 184: Guia do Iniciante em Github"
+    link: https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378
+  - type: SITE
+    title: "GitHub: diferentes maneiras de compartilhar seu projeto"
+    link: https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002
+  - type: SITE
+    title: "Websérie: Git e Github para Sobrevivência"
+    link: https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia
+  - type: PODCAST
+    title: "Hipsters 109: Git e Github"
+    link: https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474
+  - type: YOUTUBE
+    title: "Alura: Git e Github para Sobrevivência 01: Como o Git funciona?"
+    link: https://www.youtube.com/watch?v=BAmvmaKQklQ
+  - type: COURSE
+    title: "Curso Git e GitHub: compartilhando e colaborando em projetos"
+    link: https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos
+  - type: COURSE
+    title: "Curso Git e GitHub: dominando controle de versão de código"
+    link: https://cursos.alura.com.br/course/git-github-dominando-controle-versao-codigo
+  - type: challenge
+    title: "7 Days of Code: GitHub"
+    link: https://7daysofcode.io/matricula/github

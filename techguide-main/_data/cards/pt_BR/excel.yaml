@@ -1,0 +1,42 @@
+name: Excel
+logo: 
+short-description:
+key-objectives:
+  - O Microsoft Excel é um editor de planilhas produzido pela Microsoft com ferramentas de cálculo e de construção de tabelas.
+  - Realizar as operações matemáticas básicas com seus operadores (soma, subtração, multiplicação e divisão)
+  - Conhecer as principais fórmulas, como 'MÉDIA' (AVERAGE), 'ARRED' (ROUND), 'MÁXIMO' (MAX), 'MÍNIMO' (MIN), etc
+  - Realizar buscas em colunas com a função 'PROCV'
+  - Criar gráficos
+aditional-objectives:
+contents:
+  - type: SITE
+    title: "Microsoft: Treinamento em vídeo do Excel"
+    link: https://support.microsoft.com/pt-br/office/treinamento-em-v%C3%ADdeo-do-excel-9bc05390-e94c-46af-a5b3-d7c22f6990bb
+  - type: YOUTUBE
+    title: "Curso de Excel Online: O guia para Iniciantes no Excel"
+    link: https://www.youtube.com/watch?v=6Mvh4ILpQZc
+  - type: YOUTUBE
+    title: "Curso de Excel Online: Aprenda PROCV em 5 Exemplos no Excel"
+    link: https://www.youtube.com/watch?v=vUobVi_uiYE
+  - type: YOUTUBE
+    title: "Excel Online: Como Criar Gráfico Interativo no Excel para Iniciantes"
+    link: https://www.youtube.com/watch?v=MifgTFzE1JQ&ab_channel=CursodeExcelOnline
+alura-contents:
+  - type: ARTICLE
+    title: "Como usar o Excel? — um guia completo para iniciantes"
+    link: https://www.alura.com.br/artigos/excel
+  - type: YOUTUBE
+    title: "Alura: Como o Excel pode te ajudar no dia a dia"
+    link: https://www.youtube.com/watch?v=oIpz1WaRT3E
+  - type: YOUTUBE
+    title: "Alura: Excel Procx"
+    link: https://www.youtube.com/watch?v=ml16FyTyP_U
+  - type: COURSE
+    title: "Formação Excel"
+    link: https://www.alura.com.br/formacao-excel
+  - type: COURSE
+    title: "Formação Business Intelligence com Excel"
+    link: https://cursos.alura.com.br/formacao-business-intelligence-excel 
+  - type: COURSE
+    title: "Formação Excel Finanças"
+    link: https://www.alura.com.br/formacao-excel-financas
